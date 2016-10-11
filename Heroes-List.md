@@ -13,3 +13,4 @@
 * Summoner - necromancer and demonology warlock; demon, golem summoning hero
 * Rotten - affliction warlock type, dots and draining
 * Shadow - rogue like but able to control shadows ( see this trailer for an idea: http://store.steampowered.com/app/280160/ )
+* Alchemist - similar to junkrat in overwatch only this guy would be throwing bottles of poisons, potions and explosives.. but also in an AoE random style... with knockbacks and other CCs
