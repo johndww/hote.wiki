@@ -4,4 +4,4 @@ Music
 * Action Fantasy Pack - $88 - https://audiojungle.net/item/action-fantasy-pack/12645663 - contains 3 tracks which we can use in different parts of the game for variety
 * Action Thriller - $76 - https://audiojungle.net/item/action-thriller/18074697 - comes in 3 different lengths, this would be very suitable to use during fights
 * Heroic Fantasy Adventure - $48 - https://audiojungle.net/item/heroic-fantasy-adventure/17813425 - very WoW like, reminds me of Stormwind which I like a lot
-
+* Together we shall fight - $60 - https://audiojungle.net/item/together-we-shall-fight/2492888 - we could probably cut this into 2 and have the first part that's slower for the UI and the second part for when the fight starts during combat
