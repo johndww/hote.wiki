@@ -1,10 +1,10 @@
 ## For release:
-Earth Mage
-Wind Slicer
-Holy Warrior
-Archer
-Sorcereress
-Brute
+* Earth Mage
+* Wind Slicer
+* Holy Warrior
+* Archer
+* Sorcereress
+* Brute
 
 ----
 
