@@ -5,3 +5,4 @@ Music
 * Action Thriller - $76 - https://audiojungle.net/item/action-thriller/18074697 - comes in 3 different lengths, this would be very suitable to use during fights
 * Heroic Fantasy Adventure - $48 - https://audiojungle.net/item/heroic-fantasy-adventure/17813425 - very WoW like, reminds me of Stormwind which I like a lot
 * Together we shall fight - $60 - https://audiojungle.net/item/together-we-shall-fight/2492888 - we could probably cut this into 2 and have the first part that's slower for the UI and the second part for when the fight starts during combat
+* The battle begins - $36 - https://audiojungle.net/item/the-battle-begins/7938973 - only one short track as a loop but very suitable for the actual fighting... we'd still need one more for the UI though... we could maybe play this same loop but at a much lower volume
