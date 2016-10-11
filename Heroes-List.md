@@ -2,8 +2,8 @@
 * Earth Mage
 * Wind Slicer
 * Holy Warrior
-* Archer
-* Sorcereress
+* Archer (Female)
+* Sorceress (Female)
 * Brute
 
 ----
