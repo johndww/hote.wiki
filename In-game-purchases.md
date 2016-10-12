@@ -1,5 +1,5 @@
 ## Phase 1 - Ads
-* ads show up on the score screen at the end of an activity. you can buy an upgrade to hide them.
+* Ads show up on the score screen at the end of an activity. you can buy an upgrade to hide them.
 
 ----
 
