@@ -10,3 +10,8 @@
 * Completing the silver upgrade requirements will allow you to purchase that skin upgrade. Completing the gold upgrade requirements will allow you to purchase that skin upgrade but it will also reward you one extra diamond for that week.
 * As a result, with 6 heroes, simply from playing the game you can get your skins in 6 weeks or 1 if you use real money.
 * On the home screen we'll have a button titled "Armors Vault" or something like that where we'll showcase all of these skins, categorized by hero with descriptions on how to get them so people know what they're playing for. We'll also post info tips on loading screens or on the scoreboard to notify people that they can check the Armors Vault to see what skins they can buy.
+
+----
+
+## Phase 3 - Sex Change
+* Allow characters to change from male to female and vice versa. This should be more of an update to the transmog system in terms of functionality.
