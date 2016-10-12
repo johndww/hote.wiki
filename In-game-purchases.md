@@ -15,3 +15,8 @@
 
 ## Phase 3 - Sex Change
 * Allow characters to change from male to female and vice versa. This should be more of an update to the transmog system in terms of functionality.
+
+----
+
+## Phase 4 - Transmog Colors (if possible)
+* Recolor your gear. As of now I'm not entirely sure how we'll do this technology wise. I know that it involves writing a custom material script or maybe even using an existing one, but not sure if it'll work well on mobile devices due to how expensive it may be in terms of CPU / GPU resources. It would be a really cool thing to have though that would help us make more money with less work.
