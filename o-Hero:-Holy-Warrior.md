@@ -20,6 +20,6 @@ Throw a hammer at a target location dealing AoE damage and lowering the damage o
 
 ----
 
-**Red Ability**: Rejuvenating Presence
+**Purple Ability**: Rejuvenating Presence
 
 For the next 4 seconds transform all incoming damage at a target location into healing.
