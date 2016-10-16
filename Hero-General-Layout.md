@@ -2,8 +2,11 @@ Total HP: 2000
 Auto attacks DPS: 50 - the speed and number of the attacks will vary. The earth mage for example will do 3 attacks of 30 > 50 > 70 damage over 3 seconds.
 
 GREEN Ability - Healing - Target Impact: 30HPS
+
 BLUE Ability - Utility - Target Impact: 30HPS
+
 RED Ability - Damage - Target Impact: 40DPS Single target / 20DPS AoE per player
+
 PURPLE Ability - Ultimate - Target Impact: 500 DMG per player AoE / 500 Healing per player AoE + Utility effect
 
 The green / blue / red ability impact is calculated if they were to be used on CD as soon as they were up. So a heal for 300 every 10 seconds would provide a 30HPS.
