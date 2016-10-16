@@ -7,6 +7,7 @@
 ----
 
 **Green Ability**: Petrifying rejuvenation
+
 Hero turns into a stone for 2 seconds becoming immune to damage. Hero also heals for 300HP. 15 sec CD.
 // Damage taken over 2 seconds + 300HP should be around 450HP saved versus normal attacks. With a 15 sec CD it should average to 30HPS. This ability can be stronger if used vs a damage attack.
 
