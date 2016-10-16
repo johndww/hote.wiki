@@ -2,12 +2,24 @@
 
 ----
 
-This is still work in progress but bellow you can see some ideas that I'm playing with. This hero will feel similar to a paladin in WoW.
+**Green Ability**: Light's protection
+
+Create a strong shield under which allies can enter worth 420HP, 14 seconds CD.
 
 ----
+
+**Blue Ability**: Defender's Wrath
 
 Charge at the enemy and create a bubble at the target location. Players cant attack other players outside of that bubble. Players from outside the bubble can break it by attacking it. Players inside the bubble can just move out of it.
 
 ----
 
-Hero absorbs all the damage around him (in a medium range) over the next 3 seconds. Absorbed damage is transformed into healing and it heals the lowest HP friendly hero.
+**Red Ability**: Holy Hammer
+
+Throw a hammer at a target location dealing AoE damage and lowering the damage of enemies sitting in it by 50%.
+
+----
+
+**Red Ability**: Rejuvenating presence
+
+For the next 4 seconds transform all incoming damage at a target location into healing.
