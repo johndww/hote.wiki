@@ -4,4 +4,4 @@
 
 **Blue Ability**: Swift Like the Wind
 
-The hero spins like a projectile and flies to the target location. At the original position and at the target position the hero creates a vortex which will pull enemy targets trying to leave back in for its duration. Enemy targets affected by these vortexes are also slowed.
+Using a gust of wind, the hero is able to travel swiftly to the target location. At both his original location and the target one, the hero summons two vortexes which pulls enemies into them while slowing them down.
