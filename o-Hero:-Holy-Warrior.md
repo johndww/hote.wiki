@@ -10,7 +10,7 @@ Create a strong shield under which allies can enter worth 420HP, 14 seconds CD.
 
 **Blue Ability**: Defender's Wrath
 
-Charge at the enemy and create a bubble at the target location. Enemy heroes cant attack other players outside of that bubble. Heroes from outside the bubble can break the bubble by attacking it. Players inside the bubble can move out from under the bubble.
+Charge the enemy and create a light shield at the target location. Enemy heroes inside it cant attack other players outside of that shield. Heroes from outside the shield must first break it by attacking it before attacking enemy heroes under it. Heroes inside the shield can move out from under it.
 
 ----
 
