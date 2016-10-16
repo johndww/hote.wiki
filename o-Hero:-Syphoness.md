@@ -22,4 +22,4 @@ At the target location, the Syphoness will prevent the next ability for firing o
 
 **Purple Ability**: Darkness Everywhere
 
-Darken the screen of the enemy player for 5 seconds. The enemy player can still see the UI and use abilities but will no longer see any of the heroes or the environment for that duration.
+Darken the screen of the enemy player for 6 seconds. The enemy player can still see the UI and use abilities but will no longer see any of the heroes or the environment for that duration.
