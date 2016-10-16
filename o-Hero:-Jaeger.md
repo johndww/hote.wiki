@@ -2,3 +2,4 @@
 
 ----
 
+Shoot a storm of arrows at a target location rooting all enemies and doing AoE damage.
