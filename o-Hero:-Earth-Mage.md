@@ -1,4 +1,7 @@
 ![](http://3d-sign.com/hote/earth_mage.jpg)
+
+----
+
 **Auto attacks**: 3 different attacks over 3 seconds doing 30 damage, 50 damage and 70 damage.
 
 ----
