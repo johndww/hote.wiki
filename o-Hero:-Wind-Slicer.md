@@ -1,3 +1,7 @@
+![](http://3d-sign.com/hote/wind_slicer.jpg)
+
+----
+
 This is still work in progress but bellow you can see some ideas that I'm playing with. 
 
 ----
