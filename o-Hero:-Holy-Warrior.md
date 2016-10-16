@@ -1,3 +1,7 @@
+![](http://3d-sign.com/hote/holy_warrior.jpg)
+
+----
+
 This is still work in progress but bellow you can see some ideas that I'm playing with. This hero will feel similar to a paladin in WoW.
 
 ----
