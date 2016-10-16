@@ -2,8 +2,25 @@
 
 ----
 
-Leap through the air at the target location, smashing the hammer hard into the ground and stunning everyone the area where he lands.
+**Green Ability**: Groomed for war
+
+The gladiator restores 20HP every second it is alive. For the next 4 seconds, all the damage done by the gladiator also heals him for the same amount.
 
 ----
 
+**Blue Ability**: Heat of the battle
+
+Leap through the air at the target location, smashing the hammer hard into the ground and stunning everyone for 3 seconds at the area where he lands.
+
+----
+
+**Red Ability**: Shattering hammer
+
 Smash the hammer hard into the ground causing the earth to crack and doing AoE damage in front of the Gladiator.
+
+----
+
+**Purple**: Battle roar
+
+All enemies around the gladiator are slowed down, unable to use any healing abilities and do 50% less damage for the next 6 seconds.
+
