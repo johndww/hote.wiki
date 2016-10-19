@@ -7,4 +7,4 @@ HOW TO ADD A NEW HERO:
 5. Unity: add the new UI abilities for your hero to the overall canvas by duplicating the EarthMage. disabled. abilitity onClick can be left unchanged
 6. Unity: update UIControlScript public var to link your new Hero Abilities UI
 
-optional if you want your hero to start as one of the 4 starting chars, 
+optional if you want your hero to start as one of the 4 starting chars, open the Player game object in Unity Hierarchy and in the public array variable, Character Prefabs, set the 4 you want to use.
