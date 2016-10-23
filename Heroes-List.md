@@ -1,10 +1,10 @@
 ## For release:
 * Earth Mage
-* Wind Slicer
+* Alchemist
 * Holy Warrior
-* Archer (Female)
-* Sorceress (Female)
-* Brute
+* Jaeger (Female)
+* Siphoness (Female)
+* Gladiator
 
 ----
 
