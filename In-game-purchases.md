@@ -1,6 +1,6 @@
 ## Phase 1 - Ads
 * Ads show up on the score screen at the end of an activity. You can buy an upgrade to hide them from the in game store.
-* Items that allow you to boast your victory. ex: I own you flag in WoW. Maybe victory poses for your heroes.
+* Items that allow you to boast your victory. ex: I own you flag in WoW. Maybe victory poses for your heroes that say a certain message like "Good game" or "U mad?" and etc... At the end of a game the player who won would be able to show these little clips which would be live and include his own actual heroes.
 
 ----
 
