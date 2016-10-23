@@ -1,6 +1,6 @@
 ## Phase 1 - Ads
 * Ads show up on the score screen at the end of an activity. You can buy an upgrade to hide them from the in game store.
-* Items that allow you to boast your victory. ex: I own you flag in WoW. Maybe victory poses for your heroes that say a certain message like "Good game" or "U mad?" and etc... At the end of a game the player who won would be able to show these little clips which would be live and include his own actual heroes.
+* Items that allow you to boast your victory but also send a message. One example would be poses for your heroes coupled with a message. The poses would be similar to those in Overwatch when they show the winning team. They could also be accompanied in the design by a message in 3D letters or something cool. These messages could be of multiple kinds such as "Good game" or "Don't be mad" and etc... These poses would be live with the in-game characters the user has further increasing the importance of transmogs and having unique or hard to get mogs for your heroes.
 
 ----
 
