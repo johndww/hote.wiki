@@ -6,3 +6,4 @@
 * for the next 4 seconds, at the target location, any hero that dies will come back with 50% HP.
 * boost max HP Lucio style
 * portals similar to the demonic gate
+* imovable / imobile
