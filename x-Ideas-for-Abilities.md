@@ -4,3 +4,5 @@
 * flash bang / darkness idea where the screen of the enemy turns black / white or has something on top and for a short period of time you can't see the heroes and arena anymore, you can still see and use the UI though
 * lock enemy hero abilities so they're unusable while they sit in that area effect.. they can still auto attack or move out
 * for the next 4 seconds, at the target location, any hero that dies will come back with 50% HP.
+* boost max HP Lucio style
+* portals similar to the demonic gate
