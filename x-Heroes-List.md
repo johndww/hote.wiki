@@ -1,6 +1,6 @@
 ## For release:
-* Earth Mage
 * Alchemist
+* Earth Mage
 * Holy Warrior
 * Jaeger (Female)
 * Siphoness (Female)
