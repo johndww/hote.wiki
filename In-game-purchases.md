@@ -1,4 +1,4 @@
-## Phase 1 - Ads
+## Phase 1 - Ads & Poses
 * Ads show up on the score screen at the end of an activity. You can buy an upgrade to hide them from the in game store.
 * At the end of each arena match, there will be a winning team screen where the characters of the winner are being shown posing similar to OverWatch using the actual characters of the hero and his current skins. This will allow character customization to be even more important as you can show off your hard earned skins. We can sell poses for both individual characters but also group poses or environments that appear behind the winners. We can go even further to allow the display of some of their achievements somewhere in the bqckground.
 
