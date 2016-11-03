@@ -1,6 +1,6 @@
 ## Phase 1 - Ads
 * Ads show up on the score screen at the end of an activity. You can buy an upgrade to hide them from the in game store.
-* Items that allow you to boast your victory but also send a message. One example would be poses for your heroes coupled with a message. The poses would be similar to those in Overwatch when they show the winning team. They could also be accompanied in the design by a message in 3D letters or something cool. These messages could be of multiple kinds such as "Good game" or "Don't be mad" and etc... These poses would be live with the in-game characters the user has further increasing the importance of transmogs and having unique or hard to get mogs for your heroes. At the end of a game, the winning player would have the option to show one of these short clips (3-5 seconds) if they wish to or if they own any. The player that lost would only be able to leave the game 3-5 seconds after the clip. We could even combine these poses with the score screen.
+* At the end of each arena match, there will be a winning team screen where the characters of the winner are being shown posing similar to OverWatch using the actual characters of the hero and his current skins. This will allow character customization to be even more important as you can show off your hard earned skins. We can sell poses for both individual characters but also group poses or environments that appear behind the winners. We can go even further to allow the display of some of their achievements somewhere in the bqckground.
 
 ----
 
