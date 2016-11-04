@@ -7,3 +7,4 @@
 * boost max HP Lucio style
 * portals similar to the demonic gate
 * imovable / imobile
+* mark a target increasing the damage it takes by 50%
