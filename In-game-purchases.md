@@ -11,10 +11,12 @@
 * Completing the silver upgrade requirements will allow you to purchase that skin upgrade. Completing the gold upgrade requirements will allow you to purchase that skin upgrade but it will also reward you one extra diamond for that week.
 * As a result, with 6 heroes, simply from playing the game you can get your skins in 6 weeks or 1 if you use real money.
 * On the home screen we'll have a button titled "Armors Vault" or something like that where we'll showcase all of these skins, categorized by hero with descriptions on how to get them so people know what they're playing for. We'll also post info tips on loading screens or on the scoreboard to notify people that they can check the Armors Vault to see what skins they can buy.
+* These diamonds (aka the currency to buy these skins) will also be available on the store but again, just having the diamonds won't allow you to buy everything, there will be additional requirements too like completing the activity or having a specific rank.
 
 ----
 
-## Phase 3 - Poses* At the end of each arena match, there will be a winning team screen where the characters of the winner are being shown posing similar to OverWatch using the actual characters of the hero and his current skins. This will allow character customization to be even more important as you can show off your hard earned skins. We can sell poses for both individual characters but also group poses or environments that appear behind the winners. We can go even further to allow the display of some of their achievements somewhere in the background. So there will be a decent customization for the end screen consisting of individual hero poses, group positions, backgrounds and achievement displays.
+## Phase 3 - Poses
+* At the end of each arena match, there will be a winning team screen where the characters of the winner are being shown posing similar to OverWatch using the actual characters of the hero and his current skins. This will allow character customization to be even more important as you can show off your hard earned skins. We can sell poses for both individual characters but also group poses or environments that appear behind the winners. We can go even further to allow the display of some of their achievements somewhere in the background. So there will be a decent customization for the end screen consisting of individual hero poses, group positions, backgrounds and achievement displays.
 
 
 ----
