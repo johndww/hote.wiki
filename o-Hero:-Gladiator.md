@@ -4,7 +4,7 @@
 
 **Green Ability**: Groomed for War
 
-The gladiator restores 20HP every second it is alive. For the next 4 seconds, all the damage done by the gladiator also heals him for the same amount.
+The gladiator restores 20HP every second it is alive. For the next 8 seconds, all the damage done by the gladiator also heals him for 50% of the amount.
 
 ----
 
