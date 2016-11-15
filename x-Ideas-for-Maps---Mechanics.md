@@ -17,5 +17,5 @@ Multiple players spawn in an area and fight in a free for all system for control
 
 # Objective capping with respawning
 
-Similar to the OW mechanics in a 1v1
+Similar to the OW mechanics but setup as a 1v1 with multiple heroes.
 
