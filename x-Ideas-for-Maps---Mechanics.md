@@ -1,4 +1,4 @@
-# Death Match - WoW arena like
+### Death Match - WoW arena like but with some random buffs
 
 ![](http://3d-sign.com/hote/map_mechanics.jpg)
 
@@ -9,13 +9,13 @@ We could have some cool movement mechanics so that once you enter that area wher
 
 ---
 
-# King of the hill
+### King of the hill
 
 Multiple players spawn in an area and fight in a free for all system for control of a center objective.
 
 ---
 
-# Objective capping with respawning
+### Objective capping with respawning
 
 Similar to the OW mechanics but setup as a 1v1 with multiple heroes.
 
